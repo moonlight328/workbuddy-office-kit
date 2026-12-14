@@ -1,0 +1,53 @@
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*secret*
+*credential*
+!docs/*
+
+# Binary multimedia assets (keep repository lightweight and compliant)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.ico
+*.tif
+*.tiff
+*.psd
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+
+# Office temporary lock files and archives
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+*.zip
+*.7z
+*.rar
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local test and scratch outputs
+.tmp/
+*.log
+__pycache__/
+*.pyc

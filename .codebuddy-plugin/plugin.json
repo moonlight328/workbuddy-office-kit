@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "workbuddy-office-kit",
+  "version": "1.0.0",
+  "description": "面向全员 Windows 办公同事的零门槛提效技能套件，覆盖提问引导、去 AI 味多平台写作、表格清洗分析、PPT 汇报梳理、文件安全批处理与多源一键更新。",
+  "author": {
+    "name": "WorkBuddy Office Kit Contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "office",
+    "productivity",
+    "writing",
+    "excel",
+    "ppt",
+    "file-batch",
+    "workbuddy",
+    "windows"
+  ],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "全员办公提效套件",
+          "en": "WorkBuddy Office Kit"
+        },
+        "description": {
+          "zh": "零门槛日常办公技能包：提问引导、去 AI 味写作、表格核对、PPT 汇报、安全文件批处理与多源一键更新。",
+          "en": "Zero-friction daily office skills: guided prompts, human-like writing, spreadsheet analysis, PPT storytelling, safe batch file operations, and multi-source updates."
+        }
+      }
+    }
+  }
+}

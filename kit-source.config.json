@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "kitName": "workbuddy-office-kit",
+  "version": "1.0.0",
+  "sourceType": "github",
+  "repoUrl": "https://github.com/moonlight328/workbuddy-office-kit",
+  "branch": "main",
+  "zipUrlTemplate": "{repoUrl}/archive/refs/heads/{branch}.zip",
+  "fallbackZipUrlTemplates": [
+    "{repoUrl}/-/archive/{branch}/{repoName}-{branch}.zip",
+    "{repoUrl}/archive/{branch}.zip"
+  ],
+  "skills": [
+    "office-ask-guide",
+    "office-writing-suite",
+    "office-excel-analyst",
+    "office-ppt-storyteller",
+    "office-file-batch",
+    "office-kit-manager"
+  ],
+  "templatesDir": "team-templates",
+  "sourceTypePresets": {
+    "github": "{repoUrl}/archive/refs/heads/{branch}.zip",
+    "gitlab": "{repoUrl}/-/archive/{branch}/{repoName}-{branch}.zip",
+    "gitea": "{repoUrl}/archive/{branch}.zip",
+    "generic-git": "{repoUrl}/archive/refs/heads/{branch}.zip",
+    "local": ""
+  }
+}
